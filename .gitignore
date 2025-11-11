@@ -1,0 +1,16 @@
+# Entorno virtual de Python
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
